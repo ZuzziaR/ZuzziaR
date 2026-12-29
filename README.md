@@ -1,16 +1,37 @@
-## Hi there 👋
 
-<!--
-**ZuzziaR/ZuzziaR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Zuzanna! 👋
 
-Here are some ideas to get you started:
+🎓 Automation and Robotics Engineering student at Poznan University of Technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌊 Interested in underwater robotics, marine technology and autonomous systems.
+
+## Technical Skills
+
+- **Programming:** C++, Python, Arduino
+- **Engineering Software:** MATLAB, Simulink, LTspice, Scilab, Autodesk Inventor
+- **Other:** Git, GitHub
+
+## Projects
+
+### ARENA GAME – C++ Team Project
+Collaborative development of a game in C++.
+
+My contributions:
+- Implementation of player and enemy classes.
+- Development of enemy attack mechanics.
+- Implementation of gameplay logic and game progression.
+
+[View repository](https://github.com/MikolajDIY/ARENA_GAME)
+
+## Interests
+
+- Underwater robotics and ROVs
+- Marine technology
+- Computer vision and 3D mapping
+- Autonomous systems
+- Marine life and shark research
+
+## Contact
+
+- GitHub: [ZuzziaR](https://github.com/ZuzziaR)
+
